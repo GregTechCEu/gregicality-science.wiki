@@ -1,0 +1,1 @@
+This section covers the new gameplay mechanics in GCYS.
